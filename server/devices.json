@@ -1,0 +1,10 @@
+{
+  "sample-device-uuid-1": {
+    "uuid": "sample-device-uuid-1",
+    "name": "Test Printer 1",
+    "latitude": 35.7,
+    "longitude": 51.4,
+    "status": "online",
+    "secret": "changeme"
+  },
+}

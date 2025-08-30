@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+paho-mqtt
+pyjwt
+qrcode
+Pillow
+requests
